@@ -47,7 +47,7 @@ latest_posts:
   limit: 3
 ---
 
-I am a Research Analyst at the Peterson Institute for International Economics, where I work with [Jed Kolko](https://www.piie.com/experts/senior-research-staff/jed-kolko) on projects related to U.S. economic measurement and public policy. 
+I am a Research Analyst at the Peterson Institute for International Economics, where I work with [Jed Kolko](https://www.piie.com/experts/senior-research-staff/jed-kolko) on projects related to U.S. economic measurement and government data integrity. My bio is [here](https://www.piie.com/experts/research-analysts/aidan-soares-oliveira). 
 
 Prior to joining PIIE, I spent two years as a research analyst at the Federal Reserve Bank of New York, where I assisted with empirical research on labor markets and contributed to the construction and integration of datasets used for policy and academic research. Some of these latter projects included assembling a dataset of local government investment pools and a project linking financial data on banks (with publicly traded securities) to regulatory banking data. I was also a machine learning graduate summer intern at the Federal Reserve Bank of Philadelphia where I constructed interactive visualizations of various parity measures used to detect bias in the mortgage market (using Home Mortgage Disclosure Act data). These parity measures include representativeness, equalized odds, statistical parity, conditional parity, and statistical-conditional parity.
 
